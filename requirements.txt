@@ -1,0 +1,12 @@
+transformers
+accelerate
+torch
+torchvision
+python-dotenv
+diffusers
+langchain>=0.1.0
+langchain-core
+langchain-groq
+langsmith
+google-generativeai
+streamlit
